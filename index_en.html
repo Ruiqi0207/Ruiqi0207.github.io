@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
   <head>
       <style>
             .dark-bg {
@@ -187,6 +187,10 @@ button:focus-visible, a:focus-visible {
       @supports (min-height: 100dvh) {
         body { min-height: 100dvh; }
       }
+
+      img { vertical-align: middle; }
+      body > a:first-child { display: inline-block; margin-bottom: 0.85rem; }
+      small { display: block; }
 
       /* 触屏上点完卡片会一直保持浮起，这里把悬停效果限定给有指针的设备 */
       @media (hover: none) {
