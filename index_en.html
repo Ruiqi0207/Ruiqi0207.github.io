@@ -9,7 +9,7 @@
                  background-color: lightblue;
             }
             .black {
-                 background-color: blue;
+                 background-color: #1b3f66;
             }
             /* Reset & Base */
 * {
@@ -192,6 +192,16 @@ button:focus-visible, a:focus-visible {
       body > a:first-child { display: inline-block; margin-bottom: 0.85rem; }
       small { display: block; }
 
+      /* 标题与按钮行之间原本全被 * 的 margin:0 压平，这里补回呼吸 */
+      h2 { margin-bottom: 0.4rem; }
+      h3 { margin: 1rem 0 0.5rem; }
+      .dark-b p + p { margin-top: 0.55rem; }
+
+      /* 不支持背景裁切的内核里，渐变标题会整块透明 */
+      @supports not ((-webkit-background-clip: text) or (background-clip: text)) {
+        h1 { background: none; color: #8ab4f8; -webkit-text-fill-color: #8ab4f8; }
+      }
+
       /* 触屏上点完卡片会一直保持浮起，这里把悬停效果限定给有指针的设备 */
       @media (hover: none) {
         .card:hover { transform: none; box-shadow: none; border-color: rgba(71, 85, 105, 0.4); }
@@ -203,7 +213,7 @@ button:focus-visible, a:focus-visible {
       <meta name="keywords" content="Ruiqi,锐祺官网,锐祺,RQcmd">
       <meta name="author" content="Ruiqi(15860160743@163.com)">
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <link rel="icon" type="image/ico" href="/favicon.ico">
+      <link rel="icon" type="image/x-icon" href="/favicon.ico">
     </head>
     <body class="dark-bg">
       <a href="/" style="color:white;text-decoration:none">点击切换中文</a>
