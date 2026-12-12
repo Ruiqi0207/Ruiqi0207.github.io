@@ -199,12 +199,13 @@ button:focus-visible, a:focus-visible {
 
       /* 不支持背景裁切的内核里，渐变标题会整块透明 */
       @supports not ((-webkit-background-clip: text) or (background-clip: text)) {
-        h1 { background: none; color: #8ab4f8; -webkit-text-fill-color: #8ab4f8; }
+        h1 { background: none; color: #8ab4f8 !important; -webkit-text-fill-color: #8ab4f8; }
       }
 
       /* 触屏上点完卡片会一直保持浮起，这里把悬停效果限定给有指针的设备 */
       @media (hover: none) {
         .card:hover { transform: none; box-shadow: none; border-color: rgba(71, 85, 105, 0.4); }
+        .dark-b a:hover, .dark-c a:hover, .black a:hover { opacity: 1; }
       }
     </style>
       <title>Ruiqi Official Website</title>
